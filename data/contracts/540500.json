@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "id": 540500,
+  "type": "POG",
+  "prev": null,
+  "idObrazec": 1275227,
+  "idDosje": 666784,
+  "title": "Pogodba za prvo ocenjevanje hrupa A1 0498 priključek Dragomer",
+  "procurement": "Prvo ocenjevanje hrupa za A1 0498 priključek Dragomer",
+  "kind": 1,
+  "value": 20130.0,
+  "signed": "2026-11-23",
+  "from": "2026-11-23",
+  "to": "2027-11-23",
+  "number": "001060/2026",
+  "contractors": [
+   "EPI SPEKTRUM varstvo okolja, informacijski sistemi in storitve d.o.o."
+  ],
+  "contractor_ids": [
+   "1300342000"
+  ],
+  "buyers": [
+   "DRUŽBA ZA AVTOCESTE V REPUBLIKI SLOVENIJI D.D."
+  ],
+  "ident": "JN006812/2026-POG/01",
+  "published": "2026-12-01",
+  "files": [
+   {
+    "name": "Podpisana pogodba za objavo 156-2026.pdf",
+    "url": "https://www.enarocanje.si/api/datoteka/get?id=NzEwNDQwO1BvZHBpc2FuYSBwb2dvZGJhIHphIG9iamF2byAxNTYtMjAyNi5wZGY"
+   }
+  ]
+ },
+ "fetched": "2026-12-01",
+ "v": 2
+}
