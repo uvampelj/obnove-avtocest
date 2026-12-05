@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "id": 540860,
+  "type": "POG",
+  "prev": null,
+  "idObrazec": 1276264,
+  "idDosje": 708801,
+  "title": "Izdelava dela projektne dokumentacije za izvedbo vzdrževalnih del v javno korist na delu odseka AC A1 vključno z novogradnjo viadukta Dolgi most in ostalih premostitvenih objektov znotraj območja obdelave",
+  "procurement": "Izdelava dela projektne dokumentacije za izvedbo vzdrževalnih del v javno korist na delu odseka AC A1 vključno z novogradnjo viadukta Dolgi most in ostalih premostitvenih objektov znotraj območja obdelave",
+  "kind": 1,
+  "value": 224471.47,
+  "signed": "2026-11-23",
+  "from": "2026-11-23",
+  "to": "2027-05-23",
+  "number": "001059/2026",
+  "contractors": [
+   "GRADIS biro za projektiranje Maribor d.o.o.",
+   "PONTING, inženirski biro d.o.o.",
+   "PIPENBAHER INŽENIRJI - inženirsko konzultantsko podjetje d.o.o.",
+   "PROMICO družba za projektiranje, inženiring in svetovanje d.o.o.",
+   "LINEAL biro za projektiranje, inženiring, informacijske dejavnosti, založništvo, proizvodnjo, najeme, storitve in gradbeništvo d.o.o."
+  ],
+  "contractor_ids": [
+   "5075084000",
+   "5303516000",
+   "1708597000",
+   "2170388000",
+   "5444098000"
+  ],
+  "buyers": [
+   "DRUŽBA ZA AVTOCESTE V REPUBLIKI SLOVENIJI D.D."
+  ],
+  "ident": "JN008634/2026-POG/01",
+  "published": "2026-12-04",
+  "files": [
+   {
+    "name": "JV GRADIS BP+PONTING+..._pogodba_1059-26_redacted.pdf",
+    "url": "https://www.enarocanje.si/api/datoteka/get?id=NzExMjczO0pWIEdSQURJUyBCUCtQT05USU5HKy4uLl9wb2dvZGJhXzEwNTktMjZfcmVkYWN0ZWQucGRm"
+   }
+  ]
+ },
+ "fetched": "2026-12-05",
+ "v": 2
+}

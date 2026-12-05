@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "id": 540838,
+  "type": "POG",
+  "prev": null,
+  "idObrazec": 1276217,
+  "idDosje": 581702,
+  "title": "Vzpostavitev in vzdrževanje celovite informacijske rešitve GNSS",
+  "procurement": "Vzpostavitev in vzdrževanje celovite informacijske rešitve GNSS",
+  "kind": 1,
+  "value": 1124086.04,
+  "signed": "2026-11-11",
+  "from": "2026-12-11",
+  "to": "2031-07-11",
+  "number": "001034/2026",
+  "contractors": [
+   "GDi poslovne tehnološke rešitve d.o.o."
+  ],
+  "contractor_ids": [
+   "5544017000"
+  ],
+  "buyers": [
+   "DRUŽBA ZA AVTOCESTE V REPUBLIKI SLOVENIJI D.D."
+  ],
+  "ident": "JN002324/2026-POG/01",
+  "published": "2026-12-04",
+  "files": [
+   {
+    "name": "Pogodba  st. 001034-2026_red.pdf",
+    "url": "https://www.enarocanje.si/api/datoteka/get?id=NzExMjM0O1BvZ29kYmEgIHN0LiAwMDEwMzQtMjAyNl9yZWQucGRm"
+   }
+  ]
+ },
+ "fetched": "2026-12-05",
+ "v": 2
+}
