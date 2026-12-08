@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "id": 541160,
+  "type": "POG",
+  "prev": null,
+  "idObrazec": 1277057,
+  "idDosje": 688123,
+  "title": "Pogodba za vzdrževanje signalnih tabel",
+  "procurement": "Vzdrževanje signalnih tabel",
+  "kind": 1,
+  "value": 53070.0,
+  "signed": "2026-12-04",
+  "from": "2026-12-04",
+  "to": "2029-12-04",
+  "number": "001076/2026",
+  "contractors": [
+   "ITAIA d.o.o., podjetje za računalniški in elektro inženiring"
+  ],
+  "contractor_ids": [
+   "5505771000"
+  ],
+  "buyers": [
+   "DRUŽBA ZA AVTOCESTE V REPUBLIKI SLOVENIJI D.D."
+  ],
+  "ident": "JN007991/2026-POG/01",
+  "published": "2026-12-08",
+  "files": [
+   {
+    "name": "Podpisana pogodba za objavo 1076-26 postopek 211-2026.pdf",
+    "url": "https://www.enarocanje.si/api/datoteka/get?id=NzExOTE4O1BvZHBpc2FuYSBwb2dvZGJhIHphIG9iamF2byAxMDc2LTI2IHBvc3RvcGVrIDIxMS0yMDI2LnBkZg"
+   }
+  ]
+ },
+ "fetched": "2026-12-08",
+ "v": 2
+}
