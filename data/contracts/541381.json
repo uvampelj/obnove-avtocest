@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "id": 541381,
+  "type": "DOD",
+  "prev": 509703,
+  "idObrazec": 1277704,
+  "idDosje": 526236,
+  "title": "Aneks št. 1 h koncesijski pogodbi DARS št. 939/2026 o sodelovanju na področju odstranjevanja poškodovanih ali pokvarjenih vozil nad 3.500 kg največje dovoljene mase z avtocest in hitrih cest , sklop 3 - Ljubljana; nominacija podizvajalca",
+  "procurement": "Koncesija za izvajanje storitev odstranjevanja poškodovanih ali pokvarjenih vozil nad 3.500 kg največje dovoljene mase z avtocest (AC) in hitrih cest (HC) - 9 sklopov - ponovitev",
+  "kind": 1,
+  "value": 0.0,
+  "signed": "2026-12-04",
+  "from": "2026-09-09",
+  "to": "2031-09-09",
+  "number": "000939/2026",
+  "contractors": [
+   "AVTOVLEKA JERNEJA KOPITAR s.p."
+  ],
+  "contractor_ids": [
+   "3842983000"
+  ],
+  "buyers": [
+   "DRUŽBA ZA AVTOCESTE V REPUBLIKI SLOVENIJI D.D."
+  ],
+  "ident": "JN007647/2025-POG/03-D01",
+  "published": "2026-12-09",
+  "files": [
+   {
+    "name": "aneks 1 k pog 939-2026 - za objavo na PJN.pdf",
+    "url": "https://www.enarocanje.si/api/datoteka/get?id=NzEyNDIzO2FuZWtzIDEgayBwb2cgOTM5LTIwMjYgLSB6YSBvYmphdm8gbmEgUEpOLnBkZg"
+   }
+  ]
+ },
+ "fetched": "2026-12-09",
+ "v": 2
+}
