@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "id": 552202,
+  "type": "DOD",
+  "prev": 509706,
+  "idObrazec": 1299907,
+  "idDosje": 526236,
+  "title": "Aneks št. 1 h koncesijski pogodbi DARS št. 940/2026 o sodelovanju na področju odstranjevanja poškodovanih ali pokvarjenih vozil nad 3.500 kg največje dovoljene mase z avtocest in hitrih cest , sklop 3 - Ljubljana; nominacija podizvajalca",
+  "procurement": "Koncesija za izvajanje storitev odstranjevanja poškodovanih ali pokvarjenih vozil nad 3.500 kg največje dovoljene mase z avtocest (AC) in hitrih cest (HC) - 9 sklopov - ponovitev",
+  "kind": 1,
+  "value": 0.0,
+  "signed": "2026-12-14",
+  "from": "2026-09-09",
+  "to": "2031-09-09",
+  "number": "000940/2026",
+  "contractors": [
+   "AVTOVLEKA SETNIKAR, Družba za prevoz stvari in posredništvo d.o.o."
+  ],
+  "contractor_ids": [
+   "3280659000"
+  ],
+  "buyers": [
+   "DRUŽBA ZA AVTOCESTE V REPUBLIKI SLOVENIJI D.D."
+  ],
+  "ident": "JN007647/2025-POG/05-D01",
+  "published": "2026-12-17",
+  "files": [
+   {
+    "name": "aneks 1 k pog 940-26-za objavo.pdf",
+    "url": "https://www.enarocanje.si/api/datoteka/get?id=NzM0MjAyO2FuZWtzIDEgayBwb2cgOTQwLTI2LXphIG9iamF2by5wZGY"
+   }
+  ]
+ },
+ "fetched": "2026-12-18",
+ "v": 2
+}

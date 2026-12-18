@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "id": 552270,
+  "type": "POG",
+  "prev": null,
+  "idObrazec": 1300086,
+  "idDosje": 645658,
+  "title": "Vzpostavitev in vzdrževanje PAM orodja",
+  "procurement": "Vzpostavitev in vzdrževanje PAM orodja",
+  "kind": 2,
+  "value": 127221.6,
+  "signed": "2026-11-30",
+  "from": "2026-11-30",
+  "to": "2030-05-30",
+  "number": "001065/2026",
+  "contractors": [
+   "SMARTIS, informacijski sistemi d.o.o."
+  ],
+  "contractor_ids": [
+   "3637735000"
+  ],
+  "buyers": [
+   "DRUŽBA ZA AVTOCESTE V REPUBLIKI SLOVENIJI D.D."
+  ],
+  "ident": "JN005835/2026-POG/01",
+  "published": "2026-12-18",
+  "files": [
+   {
+    "name": "Pogodba SMARTIS_127-2026_OBJAVA.pdf",
+    "url": "https://www.enarocanje.si/api/datoteka/get?id=NzM0MzYzO1BvZ29kYmEgU01BUlRJU18xMjctMjAyNl9PQkpBVkEucGRm"
+   }
+  ]
+ },
+ "fetched": "2026-12-18",
+ "v": 2
+}
