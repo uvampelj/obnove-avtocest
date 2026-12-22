@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "id": 552592,
+  "type": "POG",
+  "prev": null,
+  "idObrazec": 1300998,
+  "idDosje": 646207,
+  "title": "Izdelava PZI projektne dokumentacije za obnovo odseka AC A1 0053/0653 Vrhnika–Logatec vključno z zamenjavo nadvoza VA0149 Štampetov most od km 5,235 do km 5,243",
+  "procurement": "Izdelava PZI projektne dokumentacije za obnovo odseka AC A1 0053/0653 Vrhnika–Logatec vključno z zamenjavo nadvoza VA0149 Štampetov most od km 5,235 do km 5,243",
+  "kind": 1,
+  "value": 131753.0,
+  "signed": "2026-12-14",
+  "from": "2026-12-14",
+  "to": "2028-12-14",
+  "number": "001099/2026",
+  "contractors": [
+   "KO-BIRO podjetje za projektiranje in inženiring d.o.o."
+  ],
+  "contractor_ids": [
+   "1189620000"
+  ],
+  "buyers": [
+   "DRUŽBA ZA AVTOCESTE V REPUBLIKI SLOVENIJI D.D."
+  ],
+  "ident": "JN006302/2026-POG/01",
+  "published": "2026-12-22",
+  "files": [
+   {
+    "name": "KO-BIRO_pogodba_001099-2026_redacted.pdf",
+    "url": "https://www.enarocanje.si/api/datoteka/get?id=NzM1MDU4O0tPLUJJUk9fcG9nb2RiYV8wMDEwOTktMjAyNl9yZWRhY3RlZC5wZGY"
+   }
+  ]
+ },
+ "fetched": "2026-12-22",
+ "v": 2
+}
