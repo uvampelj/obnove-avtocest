@@ -1,0 +1,162 @@
+{
+ "row": {
+  "idObrazec": 1301491,
+  "idDosje": 666924,
+  "naslov": "Energetski pregled DARS objektov v letu 2026 na lokacijah avtocestnih baz Vransko, Hrušica, Postojna, izpostav Podtabor, Vipava, Logatec in cestninski postaji Kompolje",
+  "sifObrazecOznaka": "SL2",
+  "sifObrazecKoda": "SL2",
+  "sifPostopekFazaNaziv": "Rezultat",
+  "objavaIdent": "JN006951/2026-SL2/01",
+  "objavaDejanskaDatum": "2026-12-23T11:16:41.507",
+  "noviObrazec": true,
+  "idStariSistem": null,
+  "objavaEU": null
+ },
+ "fetched": "2026-12-24",
+ "form": {
+  "id": 1301491,
+  "idSifObrazec": 39,
+  "idSifObrazecVerzija": 39,
+  "idDosje": 666924,
+  "idObrazecPrej": 1198395,
+  "idObrazecStatus": 100,
+  "obrazecStatusNaziv": "Objavljen",
+  "naslov": "Energetski pregled DARS objektov v letu 2026 na lokacijah avtocestnih baz Vransko, Hrušica, Postojna, izpostav Podtabor, Vipava, Logatec in cestninski postaji Kompolje",
+  "kratekOpis": "Energetski pregled DARS objektov v letu 2026 na lokacijah avtocestnih baz Vransko, Hrušica, Postojna, izpostav Podtabor, Vipava, Logatec in cestninski postaji Kompolje",
+  "referencnaStevilka": "000144/2026",
+  "idSifPostopekVrsta": 7,
+  "idSifNarociloVrsta": 1,
+  "idSifCpv": 8120,
+  "vrednostOcenjenaBrezDDV": 45000.0,
+  "idSifValutaOcenjenaBrezDDV": 1,
+  "idSifPravnaPodlaga": 5,
+  "revizijaInfo": "Zakon o pravnem varstvu v postopkih javnega naročanja (Uradni list RS, št. 43/11 s spremembami)",
+  "vrednostSkupna": 24480.0,
+  "idSifValutaSkupna": 1,
+  "datumVnosa": "2026-12-23T10:39:05.53",
+  "sifObrazecKoda": "SL2",
+  "sifObrazecOznaka": "SL2",
+  "sifObrazecNaziv": "Obvestilo o oddaji naročila male vrednosti -  splošno področje",
+  "idOrganizacija": 1821,
+  "objavaDejanskaDatum": "2026-12-23T11:16:41.507",
+  "objavaIdent": "JN006951/2026-SL2/01",
+  "eFormsIdent": "8788764e-f507-4a7b-9c95-c1d0b42eb09e",
+  "eFormsFolderIdent": "d2d3dd94-77e7-4bfb-9abb-4f58255b3544",
+  "noviObrazec": true,
+  "idSifPostopekFaza": 1,
+  "ejnIdent": "JN-78920",
+  "imaFaqKalk": false,
+  "datumOdposiljanjaKalk": "2026-12-23T10:47:40.237",
+  "narocnik": [
+   {
+    "id": 1405446,
+    "idObrazec": 1301491,
+    "idSifSubjektVloga": 2,
+    "vrRed": 1,
+    "naziv": "DRUŽBA ZA AVTOCESTE V REPUBLIKI SLOVENIJI D.D.",
+    "maticna": "5814251000",
+    "mesto": "Celje",
+    "idSifDrzava": 1,
+    "idSifNuts": 1271,
+    "glavniURL": "http://www.dars.si",
+    "idSifKupecTip": 4,
+    "idSifDejavnostPodrocje": 5,
+    "sifDrzavaNaziv": "Slovenija"
+   }
+  ],
+  "obrazecKraj": [
+   {
+    "idSifDrzava": 1,
+    "idSifNuts": 1276
+   }
+  ],
+  "obrazecSklop": [
+   {
+    "id": 666417,
+    "idObrazec": 1301491,
+    "naslov": "Energetski pregled DARS objektov v letu 2026 na lokacijah avtocestnih baz Vransko, Hrušica, Postojna, izpostav Podtabor, Vipava, Logatec in cestninski postaji Kompolje",
+    "opis": "Energetski pregled DARS objektov v letu 2026 na lokacijah avtocestnih baz Vransko, Hrušica, Postojna, izpostav Podtabor, Vipava, Logatec in cestninski postaji Kompolje",
+    "idSifNarociloVrsta": 1,
+    "idSifCpv": 8120,
+    "idSifTrajanjeTip": 2,
+    "idSifObdobjeTrajanje": 2,
+    "obdobjeTrajanje": 8,
+    "vrednostOcenjenaBrezDDV": 45000.0,
+    "idSifValutaOcenjenaBrezDDV": 1,
+    "financiraEU": false,
+    "sporazumVladnaNarocila": false,
+    "meriloOpis": "cena, dodatni strokovnjaki, dodatne reference obveznega strokovnjaka, razpoložljivost merilne opreme",
+    "idSifSporazum": 1,
+    "direktivaCistaVozila": false,
+    "obrazecSklopKraj": [
+     {
+      "idSifDrzava": 1,
+      "idSifNuts": 1276
+     }
+    ],
+    "obrazecSklopMerilo": [
+     {
+      "idSifOddajaMerilo": 3,
+      "opis": "cena, dodatni strokovnjaki, dodatne reference obveznega strokovnjaka, razpoložljivost merilne opreme"
+     }
+    ]
+   }
+  ],
+  "obrazecOddaja": [
+   {
+    "id": 350642,
+    "idObrazec": 1301491,
+    "idObrazecSklop": 666417,
+    "idSifOddajaStatus": 2,
+    "oddanoSkupini": false,
+    "steviloPonudbe": 3,
+    "steviloEPonudbe": 3,
+    "steviloMspPonudbe": 3,
+    "steviloDopustno": 3,
+    "steviloNedopustno": 0,
+    "steviloNizkePonudbe": 0,
+    "steviloEuDrzave": 0,
+    "steviloNeEuDrzave": 0,
+    "steviloIzloceni": 0,
+    "vrednostMinDopustna": 24480.0,
+    "idSifValutaMinDopustna": 1,
+    "vrednostMaxDopustna": 27000.0,
+    "idSifValutaMaxDopustna": 1,
+    "vrednostIzbrana": 24480.0,
+    "idSifValutaIzbrana": 1,
+    "variantnaPonudba": false,
+    "oddajaPodizvajalcem": false,
+    "okoljskiVidik": false,
+    "eticniVidik": false,
+    "obrazecOddajaSubjekt": [
+     {
+      "id": 809747,
+      "naziv": "INEA - informatizacija, energetika, avtomatizacija d.o.o.",
+      "maticna": "5269172000",
+      "mesto": "Ljubljana",
+      "idSifDrzava": 1,
+      "idSifNuts": 1276,
+      "idSifVelikost": 5,
+      "idSubjektPrs": 116144,
+      "sifDrzavaNaziv": "Slovenija"
+     }
+    ]
+   }
+  ],
+  "obrazecPogodba": [
+   {
+    "id": 291364,
+    "naslov": "Energetski pregled DARS objektov v letu 2026 na lokacijah avtocestnih baz Vransko, Hrušica, Postojna, izpostav Podtabor, Vipava, Logatec in cestninski postaji Kompolje",
+    "internaStevilka": "001186/2026",
+    "datumSklenitev": "2026-12-18T00:00:00",
+    "obrazecPogodbaSklop": [
+     {
+      "id": 666417
+     }
+    ]
+   }
+  ],
+  "validationStatus": 2,
+  "validationStatusOpis": "OK"
+ }
+}

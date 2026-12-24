@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "id": 552788,
+  "type": "POG",
+  "prev": null,
+  "idObrazec": 1301505,
+  "idDosje": 646276,
+  "title": "Nakup, vzpostavitev in vzdrževanje požarne pregrade podatkovnega centra",
+  "procurement": "Nakup, vzpostavitev in vzdrževanje požarne pregrade podatkovnega centra",
+  "kind": 2,
+  "value": 338020.28,
+  "signed": "2026-11-30",
+  "from": "2026-11-30",
+  "to": "2032-10-30",
+  "number": "001067/2026",
+  "contractors": [
+   "Kontron SI, sistemske integracije, d.o.o."
+  ],
+  "contractor_ids": [
+   "9750681000"
+  ],
+  "buyers": [
+   "DRUŽBA ZA AVTOCESTE V REPUBLIKI SLOVENIJI D.D."
+  ],
+  "ident": "JN006391/2026-POG/01",
+  "published": "2026-12-23",
+  "files": [
+   {
+    "name": "Pogodba KONTRON SI_st 001067-2026 red.pdf",
+    "url": "https://www.enarocanje.si/api/datoteka/get?id=NzM1NTEyO1BvZ29kYmEgS09OVFJPTiBTSV9zdCAwMDEwNjctMjAyNiByZWQucGRm"
+   }
+  ]
+ },
+ "fetched": "2026-12-24",
+ "v": 2
+}
