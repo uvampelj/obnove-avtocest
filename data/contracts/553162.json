@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "id": 553162,
+  "type": "DOD",
+  "prev": 147581,
+  "idObrazec": 1302570,
+  "idDosje": 325327,
+  "title": "Aneks št. 4 k pogodbi DARS št. 428/2020: Izdelava predinvesticijske in investicijske zasnove za hitro cesto Koper – Dragonja",
+  "procurement": "Izdelava predinvesticijske zasnove in investicijske zasnove za hitro cesto Koper - Dragonja ",
+  "kind": 1,
+  "value": 549.0,
+  "signed": "2026-12-18",
+  "from": "2026-12-18",
+  "to": "2028-12-31",
+  "number": "000428/2020",
+  "contractors": [
+   "OMEGA CONSULT projektni management, d.o.o., Ljubljana"
+  ],
+  "contractor_ids": [
+   "5300568000"
+  ],
+  "buyers": [
+   "DRUŽBA ZA AVTOCESTE V REPUBLIKI SLOVENIJI D.D."
+  ],
+  "ident": "JN006635/2019-X01/POG-147581-D02",
+  "published": "2026-12-29",
+  "files": [
+   {
+    "name": "Aneks-4-Portal.pdf",
+    "url": "https://www.enarocanje.si/api/datoteka/get?id=NzM2Mjk0O0FuZWtzLTQtUG9ydGFsLnBkZg"
+   }
+  ]
+ },
+ "fetched": "2026-12-30",
+ "v": 2
+}

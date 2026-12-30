@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "id": 553236,
+  "type": "DOD",
+  "prev": 287477,
+  "idObrazec": 1302730,
+  "idDosje": 511672,
+  "title": "Aneks 2, DARS št. 1221/2026",
+  "procurement": "Prodaja in nabava energije iz sončnih elektrarn naročnika",
+  "kind": 2,
+  "value": 36600.0,
+  "signed": "2026-12-28",
+  "from": null,
+  "to": null,
+  "number": "000987/2024",
+  "contractors": [
+   "SunContract oskrba in trgovanje z energijo d.o.o."
+  ],
+  "contractor_ids": [
+   "1710460000"
+  ],
+  "buyers": [
+   "DRUŽBA ZA AVTOCESTE V REPUBLIKI SLOVENIJI D.D."
+  ],
+  "ident": "JN004653/2024-POG/01-D02",
+  "published": "2026-12-30",
+  "files": [
+   {
+    "name": "aneks 2, DARS št. 1226-2026_SunContract.pdf",
+    "url": "https://www.enarocanje.si/api/datoteka/get?id=NzM2NDI1O2FuZWtzIDIsIERBUlMgxaF0LiAxMjI2LTIwMjZfU3VuQ29udHJhY3QucGRm"
+   }
+  ]
+ },
+ "fetched": "2026-12-30",
+ "v": 2
+}

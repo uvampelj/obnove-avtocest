@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "id": 553146,
+  "type": "DOD",
+  "prev": 250422,
+  "idObrazec": 1302539,
+  "idDosje": 482810,
+  "title": "Aneks št. 2 k pogodbi DARS št. 1029/2023 za Izdelavo projektne dokumentacije za novogradnjo in izvedbo vzdrževalnih del v javno korist na odseku glavne ceste Mengeš – Žeje - Vodice",
+  "procurement": "Izdelava projektne dokumentacije za novogradnjo in izvedbo vzdrževalnih del v javno korist na odseku glavne ceste Mengeš-Žeje-Vodice",
+  "kind": 1,
+  "value": 196139.4,
+  "signed": "2026-12-18",
+  "from": "2026-12-18",
+  "to": "2027-10-05",
+  "number": "001029/2023",
+  "contractors": [
+   "PNG projekt nizke gradnje Ljubljana, d.o.o."
+  ],
+  "contractor_ids": [
+   "5346908000"
+  ],
+  "buyers": [
+   "DRUŽBA ZA AVTOCESTE V REPUBLIKI SLOVENIJI D.D."
+  ],
+  "ident": "JN003847/2023-C01/POG-250422-D02",
+  "published": "2026-12-29",
+  "files": [
+   {
+    "name": "Aneks-2-podpisan_Portal.pdf",
+    "url": "https://www.enarocanje.si/api/datoteka/get?id=NzM2MjY3O0FuZWtzLTItcG9kcGlzYW5fUG9ydGFsLnBkZg"
+   }
+  ]
+ },
+ "fetched": "2026-12-30",
+ "v": 2
+}
