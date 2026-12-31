@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "id": 553294,
+  "type": "DOD",
+  "prev": 193656,
+  "idObrazec": 1302880,
+  "idDosje": 402895,
+  "title": "Aneks 4, DARS št. 1226/2026",
+  "procurement": "Izdelava PVO za izgradnjo nove prometne povezave od priključka Šentrupert do priključka Velenje jug (1. odsek, 3. r. o. sever) in strokovne podlage za oceno vpliva posega v vodna in priobalna zemljišča",
+  "kind": 1,
+  "value": 0.0,
+  "signed": "2026-12-28",
+  "from": null,
+  "to": null,
+  "number": "001138/2021",
+  "contractors": [
+   "IPSUM, okoljske investicije, d.o.o."
+  ],
+  "contractor_ids": [
+   "1924982000"
+  ],
+  "buyers": [
+   "DRUŽBA ZA AVTOCESTE V REPUBLIKI SLOVENIJI D.D."
+  ],
+  "ident": "JN004050/2021-X01/POG-193656-D04",
+  "published": "2026-12-31",
+  "files": [
+   {
+    "name": "aneks 4, DARS št. 1226-2026_redacted.pdf",
+    "url": "https://www.enarocanje.si/api/datoteka/get?id=NzM2NTM5O2FuZWtzIDQsIERBUlMgxaF0LiAxMjI2LTIwMjZfcmVkYWN0ZWQucGRm"
+   }
+  ]
+ },
+ "fetched": "2026-12-31",
+ "v": 2
+}
